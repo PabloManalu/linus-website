@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bantuan - BusLINUS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylebantuan.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="brand">
+            <img src="assets/images/Bus LINUS.png" alt="Logo BusLINUS" class="brand-logo">
+            <div class="brand-text">
+                <span class="brand-name">BusLINUS</span>
+                <span class="brand-sub">Lintas USU</span>
+            </div>
+        </a>
+
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Rute &amp; Halte</a></li>
+                <li><a href="#">Info Layanan</a></li>
+                <li><a href="#" class="active">Bantuan</a></li>
+                <li class="divider"></li>
+                <li><span class="avatar">A</span></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Ada yang bisa kami bantu?</h1>
+            <p>Cari jawaban seputar LINUS, atau ceritakan kendalamu kepada kami.</p>
+        </section>
+
+        <section class="help">
+            <div class="faq">
+                <h2>Pertanyaan yang sering ditanyakan</h2>
+
+                <details open>
+                    <summary>Bagaimana cara melihat rute LINUS?</summary>
+                    <p>Buka halaman Rute &amp; jadwal, lalu pilih halte asal dan tujuan. Kamu juga dapat melihat gambaran jalur dan titik pemberhentian melalui peta rute yang tersedia.</p>
+                </details>
+
+                <details>
+                    <summary>Di mana saya bisa naik dan turun LINUS?</summary>
+                    <p>Naik dan turunlah di halte LINUS yang tertera pada peta Rute &amp; Halte.</p>
+                </details>
+
+                <details>
+                    <summary>Apakah waktu keberangkatan selalu sama?</summary>
+                    <p>Waktu keberangkatan dapat berubah sewaktu-waktu. Cek halaman Info Layanan untuk jadwal terbaru.</p>
+                </details>
+
+                <details>
+                    <summary>Apa yang harus dilakukan jika barang tertinggal?</summary>
+                    <p>Catat waktu perjalanan, rute, dan ciri barangmu, lalu kirimkan melalui formulir Hubungi LINUS.</p>
+                </details>
+
+                <details>
+                    <summary>Bagaimana cara menyampaikan masukan?</summary>
+                    <p>Pilih topik "Masukan" pada formulir Hubungi LINUS, lalu tuliskan saran atau kritikmu.</p>
+                </details>
+            </div>
+
+            <aside class="contact-card">
+                <h2>Hubungi LINUS</h2>
+                <p class="contact-desc">Punya pertanyaan atau masukan? Kami dengarkan.</p>
+
+                <form action="#" method="post">
+                    <label for="nama">Nama lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Masukkan email">
+
+                    <label for="topik">Topik pesan</label>
+                    <select id="topik" name="topik">
+                        <option value="" selected disabled>Pilih topik bantuan</option>
+                        <option value="rute">Rute &amp; halte</option>
+                        <option value="jadwal">Jadwal keberangkatan</option>
+                        <option value="barang">Barang tertinggal</option>
+                        <option value="masukan">Masukan</option>
+                    </select>
+
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="4" placeholder="Ceritakan pertanyaan atau kendalamu..."></textarea>
+
+                    <button type="submit">Kirim pesan <span aria-hidden="true">&#8599;</span></button>
+                </form>
+            </aside>
+        </section>
+
+        <section class="lost">
+            <h2>Barang tertinggal di bus?</h2>
+            <p>Catat waktu perjalanan, rute, dan ciri barangmu. Informasi tersebut membantu pengelola melakukan pengecekan dengan lebih mudah.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>LINUS</h3>
+                <p class="tagline">Teman perjalanan di dalam kampus.</p>
+                <p class="small">Satu perjalanan kecil,<br>langkah baik untuk kampus kita.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Jelajahi</h4>
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#">Rute &amp; Halte</a></li>
+                    <li><a href="#">Info layanan</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Informasi</h4>
+                <ul>
+                    <li><a href="#">Tentang LINUS</a></li>
+                    <li><a href="#">Pusat bantuan</a></li>
+                    <li><a href="#">Kirim masukan</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>Universitas Sumatera Utara</span>
+            <span>&copy; 2026 LINUS &bull; All rights reserved</span>
+        </div>
+    </footer>
+
+</body>
+</html>
