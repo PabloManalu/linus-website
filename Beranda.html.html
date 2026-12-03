@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BusLINUS - Lintas USU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#" class="brand">
+      <span class="brand__icon">
+        <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="8" width="30" height="21" rx="4"/>
+          <path d="M5 18h30M13 8v10M22 8v10"/>
+          <circle cx="12" cy="29" r="2.4"/>
+          <circle cx="28" cy="29" r="2.4"/>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <strong>BusLINUS</strong>
+        <small>Lintas USU</small>
+      </span>
+    </a>
+
+    <nav class="nav">
+      <a href="#" class="nav__link nav__link--active">Beranda</a>
+      <a href="#" class="nav__link">Rute &amp; Halte</a>
+      <a href="#" class="nav__link">Info Layanan</a>
+      <a href="#" class="nav__link">Bantuan</a>
+      <span class="nav__divider"></span>
+      <a href="#" class="nav__avatar">A</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__content">
+      <span class="badge"><i class="badge__dot"></i>Bus Beroperasi</span>
+      <h1>Pantau Perjalanan LINUS</h1>
+      <p>Temukan informasi perjalanan dan layanan bus kampus<br>dalam satu tempat</p>
+    </div>
+  </section>
+
+  <!-- ============ MAIN BACKGROUND WRAPPER ============ -->
+  <main class="main">
+
+    <!-- Temukan informasi -->
+    <section class="section find">
+      <h2 class="title-lg">Temukan informasi yang kamu perlukan</h2>
+      <p class="subtitle">Cari tahu rute, halte, dan berbagai hal yang perlu kamu ketahui sebelum menggunakan layanan</p>
+
+      <div class="cards">
+        <a href="#" class="card card--primary">
+          <span class="card__num">01</span>
+          <span class="card__arrow">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </span>
+          <h3>Rute &amp; jadwal</h3>
+          <p>Pilih jalur, lihat estimasi waktu,<br>dan rencanakan keberangkatan.</p>
+          <span class="card__link">Temukan rute <b>&rarr;</b></span>
+        </a>
+
+        <a href="#" class="card">
+          <span class="card__num">02</span>
+          <span class="card__arrow">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </span>
+          <h3>Halte terdekat</h3>
+          <p>Kenali titik pemberhentian<br>di sekitar aktivitas kampusmu.</p>
+          <span class="card__link">Jelajahi halte <b>&rarr;</b></span>
+        </a>
+
+        <a href="#" class="card">
+          <span class="card__num">03</span>
+          <span class="card__arrow">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </span>
+          <h3>Info layanan</h3>
+          <p>Cari tahu tentang armada,<br>panduan naik, dan ketentuan LINUS.</p>
+          <span class="card__link">Kenali layanan <b>&rarr;</b></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Jam operasional -->
+    <section class="hours">
+      <img class="hours__bus" src="images/bus-side.png" alt="Bus LINUS">
+      <div class="hours__info">
+        <h2>Informasi Jam Operasional Bus LINUS</h2>
+        <div class="hours__boxes">
+          <div class="hours__box">
+            <strong>07.00</strong>
+            <span>Mulai operasional</span>
+          </div>
+          <div class="hours__box">
+            <strong>17.00</strong>
+            <span>Akhir operasional</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Langkah perjalanan -->
+    <section class="section steps">
+      <h2 class="title-lg">Perjalanan dengan LINUS, kini lebih mudah</h2>
+      <p class="subtitle">Ikuti langkah sederhana untuk menikmati layanan LINUS</p>
+
+      <ol class="steps__list">
+        <li class="step step--active">
+          <span class="step__num">1</span>
+          <div>
+            <h3>Cek rute &amp; status operasional</h3>
+            <p>Tentukan halte awal dan tujuanmu, lalu pastikan layanan LINUS sedang beroperasi</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">2</span>
+          <div>
+            <h3>Tunggu di halte</h3>
+            <p>Datang lebih awal dan tunggu bus di halte yang telah kamu pilih</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">3</span>
+          <div>
+            <h3>Naik dan nikmati perjalanan</h3>
+            <p>Dahulukan penumpang yang akan turun sebelum memasuki bus</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Seputar LINUS -->
+    <section class="section about">
+      <h2 class="title-lg title-lg--sm">Seputar LINUS</h2>
+
+      <div class="about__top">
+        <img class="about__photo" src="images/bus-halte.jpg" alt="Penumpang menunggu bus LINUS di halte">
+
+        <article class="panel panel--user">
+          <span class="eyebrow">UNTUK PENGGUNA</span>
+          <hr>
+          <h3>Perjalanan nyaman dimulai dari kita.</h3>
+          <p>Jaga ketertiban dan saling menghargai selama menggunakan layanan LINUS.</p>
+          <div class="panel__note">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M8 12.5l2.5 2 3-3.5"/></svg>
+            <span>Karena perjalanan yang nyaman adalah tanggung jawab bersama</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="about__bottom">
+        <article class="panel panel--half">
+          <span class="eyebrow eyebrow--icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5C5 4.5 8 4.5 12 6.5c4-2 7-2 9-1v13c-2-1-5-1-9 1-4-2-7-2-9-1z"/><path d="M12 6.5v13"/></svg>
+            TENTANG LINUS
+          </span>
+          <hr>
+          <h3>Sejarah LINUS</h3>
+          <p>Kenali latar belakang dan perkembangan LINUS</p>
+          <a href="#sejarah" class="btn">Baca Selengkapnya <b>&rarr;</b></a>
+        </article>
+
+        <article class="panel panel--half">
+          <span class="eyebrow eyebrow--icon">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>
+            PUSAT BANTUAN
+          </span>
+          <hr>
+          <h3>Butuh bantuan?</h3>
+          <p>Temukan jawaban atas pertanyaan seputar LINUS</p>
+          <a href="#" class="btn">Lihat bantuan <b>&rarr;</b></a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <h4>LINUS</h4>
+        <p>Teman perjalanan di dalam kampus.</p>
+        <small>Satu perjalanan kecil,<br>langkah baik untuk kampus kita.</small>
+      </div>
+
+      <div class="footer__col">
+        <h5>Jelajahi</h5>
+        <a href="#">Rute &amp; jadwal</a>
+        <a href="#">Direktori halte</a>
+        <a href="#">Info layanan</a>
+      </div>
+
+      <div class="footer__col">
+        <h5>Butuh bantuan?</h5>
+        <a href="#">Pusat bantuan</a>
+        <a href="#">Barang tertinggal</a>
+        <a href="#">Kirim masukan</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>Universitas Sumatera Utara</span>
+      <span>&copy; 2026 LINUS &nbsp;&bull;&nbsp; Konsep desain</span>
+    </div>
+  </footer>
+
+  <!-- ============ POPUP SEJARAH LINUS (dibuka lewat #sejarah) ============ -->
+  <div class="modal" id="sejarah">
+    <a href="#" class="modal__backdrop" aria-label="Tutup"></a>
+
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="sejarah-title">
+      <a href="#" class="modal__x" aria-label="Tutup">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </a>
+
+      <div class="modal__head">
+        <span class="modal__icon">
+          <svg viewBox="0 0 60 40" width="64" height="44" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="6" width="50" height="26" rx="5"/>
+            <path d="M4 20h50M16 6v14M30 6v14M44 6v14"/>
+            <circle cx="16" cy="33" r="3.5"/>
+            <circle cx="42" cy="33" r="3.5"/>
+          </svg>
+        </span>
+        <h2 id="sejarah-title">Sejarah LINUS</h2>
+      </div>
+
+      <div class="modal__body">
+        <div class="modal__photos">
+          <img src="images/sejarah-1.jpg" alt="Bus LINUS di jalan kampus" style="height:285px">
+          <img src="images/sejarah-2.jpg" alt="Bus LINUS melintas" style="height:213px">
+          <img src="images/sejarah-3.jpg" alt="Gerbang Universitas Sumatera Utara" style="height:140px">
+        </div>
+
+        <ol class="timeline">
+          <li class="tl">
+            <span class="tl__year">2012</span>
+            <h3>Latar Belakang &amp; Perencanaan</h3>
+            <p>Proyek pengadaan bus kampus gratis ini dicanangkan sejak Mei 2012 oleh pihak rektorat. Tujuannya adalah mengurangi kepadatan kendaraan bermotor di dalam area kampus sekaligus menjadi bagian dari perwujudan program <strong>USU Asri</strong> yang ramah lingkungan.</p>
+          </li>
+          <li class="tl">
+            <span class="tl__year">2013</span>
+            <h3>Peluncuran Resmi</h3>
+            <p>Pada Sabtu, 9 Maret 2013, armada perdana LinUS resmi mengaspal mengelilingi kawasan Kampus USU Padang Bulan. Di masa awal peluncurannya, layanan ini sempat mengejutkan mahasiswa karena sosialisasinya yang mendadak, meski langsung disambut antusias.</p>
+          </li>
+          <li class="tl">
+            <span class="tl__year">2013</span>
+            <h3>Ekspansi Rute Kampus 2 (Kwala Bekala)</h3>
+            <p>&nbsp;Seiring berkembangnya kampus USU di kawasan Kwala Bekala (seperti kepindahan Fakultas Kehutanan), layanan LinUS diperluas tidak hanya untuk rute memutar di Kampus 1 Padang Bulan (Pintu 1 hingga Pintu 4), tetapi juga melayani perjalanan pulang-pergi rute Padang Bulan – Kwala Bekala.</p>
+          </li>
+          <li class="tl">
+            <span class="tl__year">2020</span>
+            <h3>Vakum Akibat Pandemi (2020 - 2022)</h3>
+            <p>Selama masa pandemi COVID-19 dan pemberlakuan perkuliahan daring, operasional Bus LinUS sempat terhenti selama sekitar dua tahun.</p>
+          </li>
+          <li class="tl">
+            <span class="tl__year">2022</span>
+            <h3>Beroperasi kembali &amp; Tantangan Armada (2022 - Sekarang)</h3>
+            <p>Pada September 2022, seiring kembalinya perkuliahan tatap muka, Bus LinUS kembali diaktifkan. Dalam perkembangannya, operasional armada terus mengalami penyesuaian jadwal (Senin–Jumat) serta upaya peremajaan unit untuk mengatasi kendala kapasitas penumpang saat jam sibuk kuliah.</p>
+          </li>
+        </ol>
+      </div>
+
+      <img class="modal__building" src="images/gedung-usu.png" alt="">
+
+      <div class="modal__foot">
+        <a href="#" class="modal__close">Tutup</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
