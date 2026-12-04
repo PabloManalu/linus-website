@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BusLINUS - Lintas USU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rute_&_layanan.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <!-- Ganti src dengan logo bus kamu -->
+      <img src="assets/Bus LINUS.png" alt="Logo BusLINUS" class="brand-logo">
+      <div class="brand-text">
+        <span class="brand-title">BusLINUS</span>
+        <span class="brand-sub">Lintas USU</span>
+      </div>
+    </a>
+
+    <nav class="nav-menu">
+      <a href="#" class="nav-link">Beranda</a>
+      <a href="#" class="nav-link active">Rute &amp; Halte</a>
+      <a href="#" class="nav-link">Info Layanan</a>
+      <a href="#" class="nav-link">Bantuan</a>
+      <span class="nav-divider"></span>
+      <a href="#" class="avatar" aria-label="Profil">A</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1>Rute jelas. Waktu lebih terencana.</h1>
+    <p>Temukan jalur LINUS yang menghubungkan aktivitasmu di Kampus USU.</p>
+  </section>
+
+  <!-- ===== JELAJAHI RUTE ===== -->
+  <section class="routes">
+    <h2>Jelajahi Rute LINUS</h2>
+    <p class="routes-desc">Pilih rute untuk melihat titik pemberhentiannya.</p>
+
+    <div class="routes-grid">
+      <!-- Peta -->
+      <div class="map-card">
+        <div class="map-card-head">
+          <h3>Peta Rute LINUS</h3>
+          <button class="btn-expand" type="button" aria-label="Perbesar peta">
+            <!-- Ganti dengan ikon fullscreen kamu -->
+            <img src="assets/Maximize_btn.png" alt="" class="icon-expand">
+          </button>
+        </div>
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps/d/embed?mid=1mcyunkBqzOYb14fDeDwMvfR65YCZAf4&ehbc=2E312F"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Peta rute LINUS">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Daftar rute -->
+      <div class="route-list">
+        <h3>Daftar Rute</h3>
+
+        <article class="route-card">
+          <h4>Rute Pintu 1 → Pintu 4</h4>
+          <hr>
+          <p>Rute dimulai dari halte Pintu 1, sampai pemberhentian akhir yaitu halte Pintu 4.</p>
+        </article>
+
+        <article class="route-card">
+          <h4>Rute Pintu 4 → Pintu 1</h4>
+          <hr>
+          <p>Rute dimulai dari halte Pintu 4, sampai pemberhentian akhir yaitu halte Pintu 1.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DAFTAR HALTE ===== -->
+  <section class="stops">
+    <h2>Daftar Halte</h2>
+
+    <div class="stops-card">
+      <!-- Baris 1 -->
+      <div class="stop-row">
+        <div class="stop">Pintu 1</div>
+        <span class="line"></span>
+        <div class="stop">FKM</div>
+        <span class="line"></span>
+        <div class="stop">Fasilkom-TI</div>
+        <span class="line"></span>
+        <div class="stop">Pintu Sumber</div>
+      </div>
+
+      <span class="vlink right"></span>
+
+      <!-- Baris 2 -->
+      <div class="stop-row">
+        <div class="stop">FEB</div>
+        <span class="line"></span>
+        <div class="stop">FISIP</div>
+        <span class="line"></span>
+        <div class="stop">Pintu Doraemon</div>
+      </div>
+
+      <span class="vlink left"></span>
+
+      <!-- Baris 3 -->
+      <div class="stop-row">
+        <div class="stop">FMIPA</div>
+        <span class="line"></span>
+        <div class="stop">Pintu Jebol</div>
+        <span class="line"></span>
+        <div class="stop">Farmasi</div>
+        <span class="line"></span>
+        <div class="stop">Pintu 4</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>LINUS</h3>
+        <p>Teman perjalanan di dalam kampus.</p>
+        <p class="small">Satu perjalanan kecil,<br>langkah baik untuk kampus kita.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Jelajahi</h4>
+        <ul>
+          <li><a href="#">Rute &amp; jadwal</a></li>
+          <li><a href="#">Direktori halte</a></li>
+          <li><a href="#">Info layanan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Butuh bantuan?</h4>
+        <ul>
+          <li><a href="#">Pusat bantuan</a></li>
+          <li><a href="#">Barang tertinggal</a></li>
+          <li><a href="#">Kirim masukan</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>Universitas Sumatera Utara</span>
+      <span>© 2026 LINUS &nbsp;•&nbsp; Konsep desain</span>
+    </div>
+  </footer>
+
+</body>
+</html>
